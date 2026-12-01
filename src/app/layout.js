@@ -23,11 +23,8 @@ export const metadata = {
   applicationName: "FuelDesk",
   // iOS/iPadOS Safari "Add to Home Screen" (Safari ignores most of the manifest)
   appleWebApp: { capable: true, title: "FuelDesk", statusBarStyle: "default" },
+  // Tab favicon comes from src/app/favicon.ico + src/app/icon.png (file convention)
   icons: {
-    icon: [
-      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
-      { url: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },
-    ],
     apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180" }],
   },
   formatDetection: { telephone: false },

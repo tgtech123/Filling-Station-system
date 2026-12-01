@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
 import WhatsAppWidget from "./WhatsAppWidget";
+import InstallAppButton from "./InstallAppButton";
 import { useSessionTimeout } from "@/hooks/useSessionTimeout";
 
 export default function ClientLayout({ children }) {
@@ -33,6 +34,7 @@ export default function ClientLayout({ children }) {
       {children}
       {!hideNavAndFooter && <Footer />}
       {isLoggedIn && waFloatEnabled && <WhatsAppWidget />}
+      <InstallAppButton />
     </div>
   );
 }
